@@ -1,0 +1,32 @@
+{
+  "name": "commercial-web-stephen-project",
+  "version": "1.0.0",
+  "description": "A commercial web application for showcasing and selling household products.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "webpack --mode production",
+    "test": "jest"
+  },
+  "keywords": [
+    "ecommerce",
+    "household",
+    "products",
+    "react"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-router-dom": "^5.2.0",
+    "axios": "^0.21.1"
+  },
+  "devDependencies": {
+    "webpack": "^5.24.2",
+    "webpack-cli": "^4.5.0",
+    "babel-loader": "^8.2.2",
+    "jest": "^26.6.0",
+    "live-server": "^1.2.1"
+  }
+}

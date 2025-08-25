@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "name": "Stainless Steel Mixing Bowls Set",
+        "price": 39.99,
+        "category": "kitchenware",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz12345/mixing-bowls.jpg",
+        "alt": "Set of stainless steel mixing bowls in various sizes, perfect for cooking and baking."
+    },
+    {
+        "id": 2,
+        "name": "Silicone Spatula Set",
+        "price": 19.99,
+        "category": "kitchenware",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz12346/silicone-spatula.jpg",
+        "alt": "Durable silicone spatula set, heat resistant and perfect for non-stick cookware."
+    },
+    {
+        "id": 3,
+        "name": "Glass Measuring Cups Set",
+        "price": 24.99,
+        "category": "kitchenware",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz12347/measuring-cups.jpg",
+        "alt": "Set of glass measuring cups with easy-to-read markings for precise measurements."
+    },
+    {
+        "id": 4,
+        "name": "Non-Stick Baking Mat",
+        "price": 14.99,
+        "category": "kitchenware",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz12348/baking-mat.jpg",
+        "alt": "Reusable non-stick baking mat, perfect for baking cookies and pastries."
+    },
+    {
+        "id": 5,
+        "name": "Stainless Steel Whisk",
+        "price": 9.99,
+        "category": "kitchenware",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz12349/whisk.jpg",
+        "alt": "Durable stainless steel whisk for mixing and whipping ingredients."
+    },
+    {
+        "id": 6,
+        "name": "Cutting Board Set",
+        "price": 29.99,
+        "category": "kitchenware",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz12350/cutting-board.jpg",
+        "alt": "Set of wooden cutting boards in various sizes, ideal for food preparation."
+    },
+    {
+        "id": 7,
+        "name": "Kitchen Knife Set",
+        "price": 89.99,
+        "category": "kitchenware",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz12351/knife-set.jpg",
+        "alt": "Professional kitchen knife set with ergonomic handles and stainless steel blades."
+    },
+    {
+        "id": 8,
+        "name": "Food Storage Containers",
+        "price": 34.99,
+        "category": "kitchenware",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz12352/storage-containers.jpg",
+        "alt": "Set of airtight food storage containers for keeping food fresh."
+    },
+    {
+        "id": 9,
+        "name": "Cast Iron Skillet",
+        "price": 49.99,
+        "category": "kitchenware",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz12353/cast-iron-skillet.jpg",
+        "alt": "Durable cast iron skillet for even cooking and heat retention."
+    },
+    {
+        "id": 10,
+        "name": "Electric Kettle",
+        "price": 59.99,
+        "category": "kitchenware",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz12354/electric-kettle.jpg",
+        "alt": "Fast boiling electric kettle with automatic shut-off feature."
+    }
+]

@@ -1,0 +1,112 @@
+[
+    {
+        "id": 1,
+        "name": "Modern Wooden Dining Table",
+        "price": 499.99,
+        "category": "furniture",
+        "color": "brown",
+        "size": "large",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz123/modern-wooden-dining-table.jpg",
+        "alt": "A modern wooden dining table with a sleek design, perfect for family gatherings."
+    },
+    {
+        "id": 2,
+        "name": "Leather Sofa Set",
+        "price": 899.99,
+        "category": "furniture",
+        "color": "black",
+        "size": "large",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz124/leather-sofa-set.jpg",
+        "alt": "A luxurious leather sofa set that adds elegance to any living room."
+    },
+    {
+        "id": 3,
+        "name": "Contemporary Coffee Table",
+        "price": 199.99,
+        "category": "furniture",
+        "color": "white",
+        "size": "medium",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz125/contemporary-coffee-table.jpg",
+        "alt": "A stylish contemporary coffee table with a minimalist design."
+    },
+    {
+        "id": 4,
+        "name": "Classic Bookshelf",
+        "price": 299.99,
+        "category": "furniture",
+        "color": "brown",
+        "size": "large",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz126/classic-bookshelf.jpg",
+        "alt": "A classic wooden bookshelf that provides ample storage for books and decor."
+    },
+    {
+        "id": 5,
+        "name": "Ergonomic Office Chair",
+        "price": 149.99,
+        "category": "furniture",
+        "color": "black",
+        "size": "medium",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz127/ergonomic-office-chair.jpg",
+        "alt": "An ergonomic office chair designed for comfort during long working hours."
+    },
+    {
+        "id": 6,
+        "name": "Stylish Accent Chair",
+        "price": 249.99,
+        "category": "furniture",
+        "color": "blue",
+        "size": "medium",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz128/stylish-accent-chair.jpg",
+        "alt": "A stylish accent chair that adds a pop of color to any room."
+    },
+    {
+        "id": 7,
+        "name": "Rustic Farmhouse Dining Set",
+        "price": 799.99,
+        "category": "furniture",
+        "color": "brown",
+        "size": "large",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz129/rustic-farmhouse-dining-set.jpg",
+        "alt": "A rustic farmhouse dining set that brings warmth and charm to your dining area."
+    },
+    {
+        "id": 8,
+        "name": "Modern TV Stand",
+        "price": 299.99,
+        "category": "furniture",
+        "color": "black",
+        "size": "large",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz130/modern-tv-stand.jpg",
+        "alt": "A modern TV stand with ample storage for media devices and decor."
+    },
+    {
+        "id": 9,
+        "name": "Elegant Bed Frame",
+        "price": 399.99,
+        "category": "furniture",
+        "color": "gray",
+        "size": "king",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz131/elegant-bed-frame.jpg",
+        "alt": "An elegant king-size bed frame that enhances the beauty of your bedroom."
+    },
+    {
+        "id": 10,
+        "name": "Compact Nightstand",
+        "price": 89.99,
+        "category": "furniture",
+        "color": "white",
+        "size": "small",
+        "inStock": true,
+        "image": "https://i.postimg.cc/xyz132/compact-nightstand.jpg",
+        "alt": "A compact nightstand with a drawer for convenient storage."
+    }
+]
